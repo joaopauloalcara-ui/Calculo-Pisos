@@ -1,0 +1,6 @@
+{
+  "name": "Acabamento Inteligente",
+  "description": "Sistema especialista em vendas, cálculos técnicos de materiais de acabamento e venda casada para lojas de materiais de construção.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
